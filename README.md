@@ -1,5 +1,9 @@
 # YT Ninja (ytninza)
 
+YouTube 채널·재생목록·영상을 저장해 오프라인으로 보는 Mac·Windows 앱
+
+A Mac and Windows app that saves YouTube channels, playlists, and videos for offline viewing
+
 YouTube 채널, 재생목록, 개별 영상을 오프라인에서 볼 수 있도록 내려받는 데스크톱 앱입니다.
 
 ## 다운로드
